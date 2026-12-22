@@ -22,18 +22,25 @@ export function makePlayer(k) {
                 this.pos.y = y;
             },
 
+            enablePassthrough() {
+              this.onBeforePhysicsResolve((collision) => {
+                if (collision.target.is("passthrough") && this.isJumping()) {
+                collision.preventResolution();
+                }
+              });
+            },
      setControls() {
         this.controlHandlers = [];
 
         this.controlHandlers.push(
           k.onKeyPress((key) => {
-            if (key === "x") {
+            if (key === "space") {
               if (this.curAnim() !== "jump") this.play("jump");
               this.doubleJump();
             }
 
             if (
-              key === "z" &&
+              key === "enter" &&
               this.curAnim() !== "attack" &&
               this.isGrounded()
             ) {
@@ -61,7 +68,7 @@ export function makePlayer(k) {
 
         this.controlHandlers.push(
           k.onKeyDown((key) => {
-            if (key === "left" && !this.isAttacking) {
+            if (key === "a" && !this.isAttacking) {
               if (this.curAnim() !== "run" && this.isGrounded()) {
                 this.play("run");
               }
@@ -70,7 +77,7 @@ export function makePlayer(k) {
               return;
             }
 
-            if (key === "right" && !this.isAttacking) {
+            if (key === "d" && !this.isAttacking) {
               if (this.curAnim() !== "run" && this.isGrounded()) {
                 this.play("run");
               }
@@ -88,10 +95,24 @@ export function makePlayer(k) {
               this.curAnim() !== "jump" &&
               this.curAnim() !== "fall" &&
               this.curAnim() !== "attack"
+            
             )
               this.play("idle");
           })
         );
+      },
+      setEvents() {
+        this.onFall(() => {
+          this.play("fall");
+        });
+
+        this.onFallOff(() => {
+          this.play("idle");
+        });
+
+        this.onHeadbutt(() => {
+          this.play("fall");
+        });
       },
 
         },
