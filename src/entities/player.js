@@ -29,7 +29,7 @@ export function makePlayer(k) {
                 }
               });
             },
-     setControls() {
+      setControls() {
         this.controlHandlers = [];
 
         this.controlHandlers.push(
@@ -37,12 +37,14 @@ export function makePlayer(k) {
             if (key === "space") {
               if (this.curAnim() !== "jump") this.play("jump");
               this.doubleJump();
+            
             }
 
             if (
               key === "enter" &&
               this.curAnim() !== "attack" &&
               this.isGrounded()
+              
             ) {
               this.isAttacking = true;
               this.add([
@@ -95,7 +97,6 @@ export function makePlayer(k) {
               this.curAnim() !== "jump" &&
               this.curAnim() !== "fall" &&
               this.curAnim() !== "attack"
-            
             )
               this.play("idle");
           })
@@ -107,7 +108,11 @@ export function makePlayer(k) {
         });
 
         this.onFallOff(() => {
-          this.play("idle");
+          this.play("fall");
+        });
+
+        this.onGround(() => {
+          this.play("idle")
         });
 
         this.onHeadbutt(() => {
