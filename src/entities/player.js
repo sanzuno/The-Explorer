@@ -112,7 +112,11 @@ export function makePlayer(k) {
       },
 
       respawnIfOutOfBounds(boundValue, destinationName, previousSceneDaata = {exitName: null}){
-        //todo
+        k.onUpdate(() => {
+          if (this.pos.y > boundValue){
+            k.go(destinationName, previousSceneDaata);
+          }
+        });
       },
       setEvents() {
         this.onFall(() => {
