@@ -12,7 +12,7 @@ but this was a very good expirence
 
 ### To enjoy it Open it in web and in full screen
 
-Play it here:
+Play it here: https://sanzuno.github.io/The-Explorer/
 
 Made by **SANZUNO** 
 
@@ -26,6 +26,9 @@ Made by **SANZUNO**
 | Jump | Space |
 
 ## Screenshots
+<img width="1557" height="877" alt="{3FB69505-06F7-4662-AD20-AF8CCE450579}" src="https://github.com/user-attachments/assets/1300e5dd-a209-40f2-9087-14e3dd52553a" />
+<img width="997" height="356" alt="{3AC4E343-0DCE-43E3-8D05-5B4932BC39CE}" src="https://github.com/user-attachments/assets/bbdae60c-4acf-4741-bc6d-54615ac75f20" />
+
 
 ### AI USAGE
 * none! not even a single line
@@ -35,5 +38,5 @@ Made by **SANZUNO**
 * A keyboard
 ### HOW TO OPEN IT OR PLAY
 * download this file and open in vscode then run
-* click this link 
+* click this link https://sanzuno.github.io/The-Explorer/ 
 * you can also change code by or after downloading the zip file 
