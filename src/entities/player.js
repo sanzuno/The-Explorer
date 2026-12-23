@@ -102,6 +102,16 @@ export function makePlayer(k) {
           })
         );
       },
+
+      disableControls() {
+        for (const handler of this.controlHandlers) {
+          handler.cancel();
+        }
+      },
+
+      respawnIfOutOfBounds(boundValue, destinationName, previousSceneDaata = {exitName: null}){
+        //todo
+      },
       setEvents() {
         this.onFall(() => {
           this.play("fall");
