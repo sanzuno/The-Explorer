@@ -1,4 +1,4 @@
-# TIRAMISU RUN
+# The Explorer
 
 ## Description
 The game is built in **Vscode** with **HTML,KABOOM,JAVASCRIPT**. The goal is simple: Win.
