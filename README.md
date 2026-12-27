@@ -8,6 +8,9 @@ i spended alot time in tiles also
 while making this the main challenge i was facing was error cause java is case sensitive Y_Y and my keyboard wasnt that good so typing is also very hard.
 and also these assets and sound are not mine i find these online cause i dont have anything to make 
 
+
+its all based in a public tutorial
+
 but this was a very good expirence
 
 ### To enjoy it Open it in web and in full screen
