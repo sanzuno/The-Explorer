@@ -1,4 +1,4 @@
-import { makeCartridge } from "../entities/healthCartridge.js";
+
 import { makePlayer } from "../entities/player.js";
 import { healthBar } from "../ui/healthBar.js";
 import {
@@ -52,9 +52,6 @@ export function room2(k, roomData, previousSceneData) {
       continue;
     }
 
-    if (position.type === "cartridge") {
-      map.add(makeCartridge(k, k.vec2(position.x, position.y)));
-    }
   }
 
   const cameras = roomLayers[6].objects;
